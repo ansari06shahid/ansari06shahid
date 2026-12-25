@@ -1,13 +1,4 @@
-## Hi there 👋
-
-<!--
-**ansari06shahid/ansari06shahid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...# 💫 About Me:
+# 💫 About Me:
 🔭 I'm currently working on improving my problem-solving skills and Java development fundamentals.<br><br>👯 I'm looking to collaborate on Java-based projects and open-source contributions.<br><br>🤝 I'm looking for help with Backend Development and System Design.<br><br>🌱 I'm currently learning Data Structures & Algorithms, Core Java, SQL, Spring Boot, and REST APIs.<br><br>💬 Ask me about Java, OOPs, SQL, DBMS, and DSA.<br><br>⚡ Fun fact: I enjoy solving coding problems and turning complex concepts into simple solutions.
 
 
@@ -25,9 +16,3 @@ Here are some ideas to get you started:
 [![](https://komarev.com/ghpvc/?username=ansari06shahid&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
